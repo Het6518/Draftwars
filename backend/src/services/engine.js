@@ -1,0 +1,17 @@
+import {randomBytes,randomInt} from 'node:crypto';
+import {categories} from './catalog.js';
+export const rooms=new Map();
+const fail=(condition,message)=>{if(condition)throw Error(message)};
+export function player(name,bot=false){fail(typeof name!=='string'||!name.trim()||name.length>24,'Enter a name of 1–24 characters.');return {id:randomBytes(16).toString('hex'),name:name.trim(),budget:20,cards:[],ready:bot,bot,connected:true};}
+export function create(name,practice=false){const p=player(name);let code;do{code=randomBytes(3).toString('hex').toUpperCase()}while(rooms.has(code));const room={code,hostId:p.id,players:[p],status:'lobby',categoryId:'food',votes:{},round:0,updatedAt:Date.now(),practice};if(practice)room.players.push(...['Jamie','Alex','Sam'].map(n=>player(n,true)));rooms.set(code,room);return {room,playerId:p.id};}
+export function join(room,name){fail(room.status!=='lobby','This draft has already started.');fail(room.players.length>=6,'This room is full.');const p=player(name);room.players.push(p);return p.id;}
+export function publicRoom(r){return {...r,players:r.players.map(({id,...p})=>({...p,id:r.players.indexOf(r.players.find(x=>x.id===id)).toString()})),hostId:String(r.players.findIndex(p=>p.id===r.hostId)),turn:r.turn==null?null:String(r.turn),leader:r.leader==null?null:String(r.leader),votes:undefined,voteCount:Object.keys(r.votes).length,deck:undefined};}
+export function start(r){fail(r.players.length<2||r.players.some(p=>!p.ready),'At least two players must be ready.');r.categoryId=r.categoryId==='random'?categories[randomInt(categories.length)].id:r.categoryId;const c=categories.find(c=>c.id===r.categoryId);r.deck=[...c.cards];for(let i=r.deck.length-1;i>0;i--){const j=randomInt(i+1);[r.deck[i],r.deck[j]]=[r.deck[j],r.deck[i]];}r.status='auction';next(r);}
+export function next(r){if(r.players.every(p=>p.cards.length===4)){r.status='voting';return;}r.round++;r.card=r.deck.shift();if(!r.card){r.status='voting';return;}r.bid=0;r.leader=null;r.passed=[];r.turn=(r.round-1)%r.players.length;while(r.players[r.turn].cards.length===4)r.turn=(r.turn+1)%r.players.length;}
+export function act(r,id,type,amount){fail(r.status!=='auction','There is no live auction.');const i=r.players.findIndex(p=>p.id===id);fail(i!==r.turn,'Wait for your turn.');const p=r.players[i];if(type==='bid'){fail(!Number.isInteger(amount)||amount<=r.bid,'Bid a whole rupee above the current bid.');fail(amount>p.budget-(3-p.cards.length),'Keep ₹1 for each remaining pick.');r.bid=amount;r.leader=i;}else{fail(type!=='pass','Unknown action.');r.passed.push(i);}
+ const eligible=r.players.map((p,i)=>i).filter(i=>r.players[i].cards.length<4&&!r.passed.includes(i));
+ if(r.leader!==null&&eligible.every(i=>i===r.leader)){const winner=r.players[r.leader];winner.budget-=r.bid;winner.cards.push({...r.card,price:r.bid});r.lastWin={name:winner.name,card:r.card.name,price:r.bid};next(r);return;}
+ if(!eligible.length){r.deck.push(r.card);next(r);return;}
+ do{r.turn=(r.turn+1)%r.players.length;}while(!eligible.includes(r.turn)||r.turn===r.leader);
+}
+export function vote(r,id,target){fail(r.status!=='voting','Voting is closed.');fail(r.votes[id]!==undefined,'Your vote is already locked.');const p=r.players[Number(target)];fail(!p||p.id===id,'Choose another player’s draft.');r.votes[id]=p.id;if(Object.keys(r.votes).length===r.players.length){r.status='results';r.results=r.players.map((p,i)=>({id:String(i),votes:Object.values(r.votes).filter(v=>v===p.id).length})).sort((a,b)=>b.votes-a.votes);}}

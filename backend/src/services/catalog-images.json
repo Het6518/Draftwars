@@ -1,0 +1,2480 @@
+{
+  "food-0": {
+    "imageUrl": "/cards/food-0.jpg",
+    "title": "Pizza",
+    "source": "https://en.wikipedia.org/wiki/Pizza",
+    "credit": "Wikimedia / Pizza",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/91/Pizza-3007395.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-1": {
+    "imageUrl": "/cards/food-1.jpg",
+    "title": "Hamburger",
+    "source": "https://en.wikipedia.org/wiki/Hamburger",
+    "credit": "Wikimedia / Hamburger",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/0b/RedDot_Burger.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-2": {
+    "imageUrl": "/cards/food-2.jpg",
+    "title": "Sushi",
+    "source": "https://en.wikipedia.org/wiki/Sushi",
+    "credit": "Wikimedia / Sushi",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/60/Sushi_platter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-3": {
+    "imageUrl": "/cards/food-3.jpg",
+    "title": "Biryani",
+    "source": "https://en.wikipedia.org/wiki/Biryani",
+    "credit": "Wikimedia / Biryani",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%22Hyderabadi_Dum_Biryani%22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-4": {
+    "imageUrl": "/cards/food-4.jpg",
+    "title": "Taco",
+    "source": "https://en.wikipedia.org/wiki/Taco",
+    "credit": "Wikimedia / Taco",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/7/73/001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-5": {
+    "imageUrl": "/cards/food-5.jpg",
+    "title": "Pasta",
+    "source": "https://en.wikipedia.org/wiki/Pasta",
+    "credit": "Wikimedia / Pasta",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-6": {
+    "imageUrl": "/cards/food-6.jpg",
+    "title": "Ramen",
+    "source": "https://en.wikipedia.org/wiki/Ramen",
+    "credit": "Wikimedia / Ramen",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-7": {
+    "imageUrl": "/cards/food-7.jpg",
+    "title": "Dumpling",
+    "source": "https://en.wikipedia.org/wiki/Dumpling",
+    "credit": "Wikimedia / Dumpling",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/40/HK_SYP_%E8%A5%BF%E7%87%9F%E7%9B%A4_Sai_Ying_Pun_Kwan_Yick_Building_%E5%90%8D%E6%98%9F%E6%B5%B7%E9%AE%AE%E9%85%92%E5%AE%B6_Star_Seafood_Restaurant_food_%E5%90%9E%E9%BA%B5_Wonton_dim_sum_October_2020_SS2_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-8": {
+    "imageUrl": "/cards/food-8.jpg",
+    "title": "Croissant",
+    "source": "https://en.wikipedia.org/wiki/Croissant",
+    "credit": "Wikimedia / Croissant",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Croissant-Petr_Kratochvil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-9": {
+    "imageUrl": "/cards/food-9.jpg",
+    "title": "Pancake",
+    "source": "https://en.wikipedia.org/wiki/Pancake",
+    "credit": "Wikimedia / Pancake",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/40/Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-10": {
+    "imageUrl": "/cards/food-10.jpg",
+    "title": "Steak",
+    "source": "https://en.wikipedia.org/wiki/Steak",
+    "credit": "Wikimedia / Steak",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Steak_with_shitaki_mushrooms.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-11": {
+    "imageUrl": "/cards/food-11.jpg",
+    "title": "Falafel",
+    "source": "https://en.wikipedia.org/wiki/Falafel",
+    "credit": "Wikimedia / Falafel",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/57/Falafels_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-12": {
+    "imageUrl": "/cards/food-12.jpg",
+    "title": "Burrito",
+    "source": "https://en.wikipedia.org/wiki/Burrito",
+    "credit": "Wikimedia / Burrito",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/60/Burrito.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-13": {
+    "imageUrl": "/cards/food-13.jpg",
+    "title": "Lasagna",
+    "source": "https://en.wikipedia.org/wiki/Lasagna",
+    "credit": "Wikimedia / Lasagna",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Lasagne_-_stonesoup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-14": {
+    "imageUrl": "/cards/food-14.jpg",
+    "title": "Paella",
+    "source": "https://en.wikipedia.org/wiki/Paella",
+    "credit": "Wikimedia / Paella",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/ed/01_Paella_Valenciana_original.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-15": {
+    "imageUrl": "/cards/food-15.jpg",
+    "title": "Waffle",
+    "source": "https://en.wikipedia.org/wiki/Waffle",
+    "credit": "Wikimedia / Waffle",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Waffles_with_Strawberries.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-16": {
+    "imageUrl": "/cards/food-16.jpg",
+    "title": "Ice cream",
+    "source": "https://en.wikipedia.org/wiki/Ice_cream",
+    "credit": "Wikimedia / Ice cream",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-17": {
+    "imageUrl": "/cards/food-17.jpg",
+    "title": "Cheesecake",
+    "source": "https://en.wikipedia.org/wiki/Cheesecake",
+    "credit": "Wikimedia / Cheesecake",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Baked_cheesecake_with_raspberries_and_blueberries.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-18": {
+    "imageUrl": "/cards/food-18.jpg",
+    "title": "Doughnut",
+    "source": "https://en.wikipedia.org/wiki/Doughnut",
+    "credit": "Wikimedia / Doughnut",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Glazed-Donut.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-19": {
+    "imageUrl": "/cards/food-19.jpg",
+    "title": "Pad thai",
+    "source": "https://en.wikipedia.org/wiki/Pad_thai",
+    "credit": "Wikimedia / Pad thai",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/39/Phat_Thai_kung_Chang_Khien_street_stall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-20": {
+    "imageUrl": "/cards/food-20.jpg",
+    "title": "Nachos",
+    "source": "https://en.wikipedia.org/wiki/Nachos",
+    "credit": "Wikimedia / Nachos",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/87/Nachos-cheese.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-21": {
+    "imageUrl": "/cards/food-21.jpg",
+    "title": "Shawarma",
+    "source": "https://en.wikipedia.org/wiki/Shawarma",
+    "credit": "Wikimedia / Shawarma",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/00/Shawarma_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-22": {
+    "imageUrl": "/cards/food-22.png",
+    "title": "Hot dog",
+    "source": "https://en.wikipedia.org/wiki/Hot_dog",
+    "credit": "Wikimedia / Hot dog",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Hot_dog_with_mustard.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-23": {
+    "imageUrl": "/cards/food-23.jpg",
+    "title": "Fried chicken",
+    "source": "https://en.wikipedia.org/wiki/Fried_chicken",
+    "credit": "Wikimedia / Fried chicken",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Fried-Chicken-Set.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-24": {
+    "imageUrl": "/cards/food-24.jpg",
+    "title": "Macaroni and cheese",
+    "source": "https://en.wikipedia.org/wiki/Macaroni_and_cheese",
+    "credit": "Wikimedia / Macaroni and cheese",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/44/Original_Mac_n_Cheese_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-25": {
+    "imageUrl": "/cards/food-25.jpg",
+    "title": "Pho",
+    "source": "https://en.wikipedia.org/wiki/Pho",
+    "credit": "Wikimedia / Pho",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/52/Bowl_of_Meatball_pho.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-26": {
+    "imageUrl": "/cards/food-26.jpg",
+    "title": "Churro",
+    "source": "https://en.wikipedia.org/wiki/Churro",
+    "credit": "Wikimedia / Churro",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Chocolate_con_churros_%2827343655726%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-27": {
+    "imageUrl": "/cards/food-27.jpg",
+    "title": "Bagel",
+    "source": "https://en.wikipedia.org/wiki/Bagel",
+    "credit": "Wikimedia / Bagel",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bagel_with_sesame_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-28": {
+    "imageUrl": "/cards/food-28.jpg",
+    "title": "French toast",
+    "source": "https://en.wikipedia.org/wiki/French_toast",
+    "credit": "Wikimedia / French toast",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/42/FrenchToast.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "food-29": {
+    "imageUrl": "/cards/food-29.jpg",
+    "title": "Curry",
+    "source": "https://en.wikipedia.org/wiki/Curry",
+    "credit": "Wikimedia / Curry",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Taj_Mahal_-_Lamb_Curry_Madras.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-0": {
+    "imageUrl": "/cards/cars-0.jpg",
+    "title": "Porsche 911",
+    "source": "https://en.wikipedia.org/wiki/Porsche_911",
+    "credit": "Wikimedia / Porsche 911",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-1": {
+    "imageUrl": "/cards/cars-1.jpg",
+    "title": "Ferrari F40",
+    "source": "https://en.wikipedia.org/wiki/Ferrari_F40",
+    "credit": "Wikimedia / Ferrari F40",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/cb/F40_Ferrari_20090509.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-2": {
+    "imageUrl": "/cards/cars-2.jpg",
+    "title": "Lamborghini Miura",
+    "source": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+    "credit": "Wikimedia / Lamborghini Miura",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/e0/1971_Lamborghini_Miura_P400_SV.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-3": {
+    "imageUrl": "/cards/cars-3.jpg",
+    "title": "McLaren P1",
+    "source": "https://en.wikipedia.org/wiki/McLaren_P1",
+    "credit": "Wikimedia / McLaren P1",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c8/McLaren_P1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-4": {
+    "imageUrl": "/cards/cars-4.jpg",
+    "title": "Bugatti Chiron",
+    "source": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
+    "credit": "Wikimedia / Bugatti Chiron",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bugatti_Chiron_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-5": {
+    "imageUrl": "/cards/cars-5.jpg",
+    "title": "Aston Martin DB5",
+    "source": "https://en.wikipedia.org/wiki/Aston_Martin_DB5",
+    "credit": "Wikimedia / Aston Martin DB5",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Aston_Martin_DB5_%28Skyfall%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-6": {
+    "imageUrl": "/cards/cars-6.jpg",
+    "title": "Ford GT",
+    "source": "https://en.wikipedia.org/wiki/Ford_GT",
+    "credit": "Wikimedia / Ford GT",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ford_GT_2018_and_Ford_GT_1968_at_Legendy_2019_in_Prague_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-7": {
+    "imageUrl": "/cards/cars-7.jpg",
+    "title": "Nissan GT-R",
+    "source": "https://en.wikipedia.org/wiki/Nissan_GT-R",
+    "credit": "Wikimedia / Nissan GT-R",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2009-2010_Nissan_GT-R_%28R35%29_coupe_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-8": {
+    "imageUrl": "/cards/cars-8.png",
+    "title": "Toyota Supra",
+    "source": "https://en.wikipedia.org/wiki/Toyota_Supra",
+    "credit": "Wikimedia / Toyota Supra",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2020_Toyota_GR_Supra_%28United_States%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-9": {
+    "imageUrl": "/cards/cars-9.jpg",
+    "title": "Honda NSX",
+    "source": "https://en.wikipedia.org/wiki/Honda_NSX",
+    "credit": "Wikimedia / Honda NSX",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/2/21/AcuraNSX-05-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-10": {
+    "imageUrl": "/cards/cars-10.jpg",
+    "title": "Mazda RX-7",
+    "source": "https://en.wikipedia.org/wiki/Mazda_RX-7",
+    "credit": "Wikimedia / Mazda RX-7",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/8c/1994_Mazda_RX-7_R2_in_Vintage_Red%2C_front_left_%28Lime_Rock%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-11": {
+    "imageUrl": "/cards/cars-11.jpg",
+    "title": "BMW M3",
+    "source": "https://en.wikipedia.org/wiki/BMW_M3",
+    "credit": "Wikimedia / BMW M3",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/8a/BMW_M3_Competition_%28G80%29_IMG_4041.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-12": {
+    "imageUrl": "/cards/cars-12.jpg",
+    "title": "Mercedes-Benz G-Class",
+    "source": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class",
+    "credit": "Wikimedia / Mercedes-Benz G-Class",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/38/Mercedes-Benz_W463_G_350_BlueTEC_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-13": {
+    "imageUrl": "/cards/cars-13.jpg",
+    "title": "Audi R8",
+    "source": "https://en.wikipedia.org/wiki/Audi_R8",
+    "credit": "Wikimedia / Audi R8",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/d/d2/2018_Audi_R8_Coupe_V10_plus_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-14": {
+    "imageUrl": "/cards/cars-14.jpg",
+    "title": "Lexus LFA",
+    "source": "https://en.wikipedia.org/wiki/Lexus_LFA",
+    "credit": "Wikimedia / Lexus LFA",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/82/Lexus_LFA_001.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-15": {
+    "imageUrl": "/cards/cars-15.jpg",
+    "title": "Pagani Zonda",
+    "source": "https://en.wikipedia.org/wiki/Pagani_Zonda",
+    "credit": "Wikimedia / Pagani Zonda",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/42/Pagani_Zonda_C12_%27chassis_001%27_Genf_2019_1Y7A5539.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-16": {
+    "imageUrl": "/cards/cars-16.jpg",
+    "title": "Koenigsegg Jesko",
+    "source": "https://en.wikipedia.org/wiki/Koenigsegg_Jesko",
+    "credit": "Wikimedia / Koenigsegg Jesko",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/9f/GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0833%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-17": {
+    "imageUrl": "/cards/cars-17.jpg",
+    "title": "Dodge Viper",
+    "source": "https://en.wikipedia.org/wiki/Dodge_Viper",
+    "credit": "Wikimedia / Dodge Viper",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/89/%22_14_Fiat-Chrysler_SRT_Viper_GTS_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-18": {
+    "imageUrl": "/cards/cars-18.jpg",
+    "title": "Chevrolet Corvette",
+    "source": "https://en.wikipedia.org/wiki/Chevrolet_Corvette",
+    "credit": "Wikimedia / Chevrolet Corvette",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a2/2021_Chevrolet_Corvette_C8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-19": {
+    "imageUrl": "/cards/cars-19.jpg",
+    "title": "Ford Mustang",
+    "source": "https://en.wikipedia.org/wiki/Ford_Mustang",
+    "credit": "Wikimedia / Ford Mustang",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-20": {
+    "imageUrl": "/cards/cars-20.jpg",
+    "title": "Alpine A110",
+    "source": "https://en.wikipedia.org/wiki/Alpine_A110",
+    "credit": "Wikimedia / Alpine A110",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/99/Renault_Alpine_A_110_%28Sp%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-21": {
+    "imageUrl": "/cards/cars-21.jpg",
+    "title": "Lotus Elise",
+    "source": "https://en.wikipedia.org/wiki/Lotus_Elise",
+    "credit": "Wikimedia / Lotus Elise",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Lotus_Elise_Club_Racer_%28front_quarter%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-22": {
+    "imageUrl": "/cards/cars-22.jpg",
+    "title": "Bentley Continental GT",
+    "source": "https://en.wikipedia.org/wiki/Bentley_Continental_GT",
+    "credit": "Wikimedia / Bentley Continental GT",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Bentley_Continental_GT_First_Edition_%2849919050697%29_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cars-23": {
+    "imageUrl": "/cards/cars-23.jpg",
+    "title": "Rolls-Royce Phantom VIII",
+    "source": "https://en.wikipedia.org/wiki/Rolls-Royce_Phantom_VIII",
+    "credit": "Wikimedia / Rolls-Royce Phantom VIII",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/1c/2019_Rolls-Royce_Phantom_V12_Automatic_6.75.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-16": {
+    "imageUrl": "/cards/movies-16.jpg",
+    "title": "Jaws (film)",
+    "source": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "credit": "Wikimedia / Jaws (film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/40/Jaws_movie_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-0": {
+    "imageUrl": "/cards/football-0.jpg",
+    "title": "Lionel Messi",
+    "source": "https://en.wikipedia.org/wiki/Lionel_Messi",
+    "credit": "Wikimedia / Lionel Messi",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-1": {
+    "imageUrl": "/cards/football-1.jpg",
+    "title": "Cristiano Ronaldo",
+    "source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+    "credit": "Wikimedia / Cristiano Ronaldo",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-2": {
+    "imageUrl": "/cards/football-2.jpg",
+    "title": "Pelé",
+    "source": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+    "credit": "Wikimedia / Pelé",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-3": {
+    "imageUrl": "/cards/football-3.jpg",
+    "title": "Diego Maradona",
+    "source": "https://en.wikipedia.org/wiki/Diego_Maradona",
+    "credit": "Wikimedia / Diego Maradona",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/48/Argentina_celebrando_copa_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-4": {
+    "imageUrl": "/cards/football-4.jpg",
+    "title": "Zinedine Zidane",
+    "source": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+    "credit": "Wikimedia / Zinedine Zidane",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zinedine_Zidane_by_Tasnim_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-5": {
+    "imageUrl": "/cards/football-5.jpg",
+    "title": "Ronaldinho",
+    "source": "https://en.wikipedia.org/wiki/Ronaldinho",
+    "credit": "Wikimedia / Ronaldinho",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ronaldinho_in_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-6": {
+    "imageUrl": "/cards/football-6.jpg",
+    "title": "Ronaldo (Brazilian footballer)",
+    "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+    "credit": "Wikimedia / Ronaldo (Brazilian footballer)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/36/12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-7": {
+    "imageUrl": "/cards/football-7.jpg",
+    "title": "Thierry Henry",
+    "source": "https://en.wikipedia.org/wiki/Thierry_Henry",
+    "credit": "Wikimedia / Thierry Henry",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Thierry_Henry_%2851649035951%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-8": {
+    "imageUrl": "/cards/football-8.jpg",
+    "title": "Kylian Mbappé",
+    "source": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
+    "credit": "Wikimedia / Kylian Mbappé",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-9": {
+    "imageUrl": "/cards/football-9.jpg",
+    "title": "Erling Haaland",
+    "source": "https://en.wikipedia.org/wiki/Erling_Haaland",
+    "credit": "Wikimedia / Erling Haaland",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/43/Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-10": {
+    "imageUrl": "/cards/football-10.jpg",
+    "title": "Neymar",
+    "source": "https://en.wikipedia.org/wiki/Neymar",
+    "credit": "Wikimedia / Neymar",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-11": {
+    "imageUrl": "/cards/football-11.jpg",
+    "title": "Luka Modrić",
+    "source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
+    "credit": "Wikimedia / Luka Modrić",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/80/Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-12": {
+    "imageUrl": "/cards/football-12.jpg",
+    "title": "Andrés Iniesta",
+    "source": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta",
+    "credit": "Wikimedia / Andrés Iniesta",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-14": {
+    "imageUrl": "/cards/football-14.jpg",
+    "title": "Kevin De Bruyne",
+    "source": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
+    "credit": "Wikimedia / Kevin De Bruyne",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-15": {
+    "imageUrl": "/cards/football-15.jpg",
+    "title": "Mohamed Salah",
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Salah",
+    "credit": "Wikimedia / Mohamed Salah",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-16": {
+    "imageUrl": "/cards/football-16.jpg",
+    "title": "Sergio Ramos",
+    "source": "https://en.wikipedia.org/wiki/Sergio_Ramos",
+    "credit": "Wikimedia / Sergio Ramos",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Sergio_Ramos_Interview_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-17": {
+    "imageUrl": "/cards/football-17.jpg",
+    "title": "Paolo Maldini",
+    "source": "https://en.wikipedia.org/wiki/Paolo_Maldini",
+    "credit": "Wikimedia / Paolo Maldini",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Paolo_Maldini_AC_Milan_Technical_director_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-18": {
+    "imageUrl": "/cards/football-18.jpg",
+    "title": "Virgil van Dijk",
+    "source": "https://en.wikipedia.org/wiki/Virgil_van_Dijk",
+    "credit": "Wikimedia / Virgil van Dijk",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/5d/20160604_AUT_NED_8876_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-19": {
+    "imageUrl": "/cards/football-19.jpg",
+    "title": "Cafu",
+    "source": "https://en.wikipedia.org/wiki/Cafu",
+    "credit": "Wikimedia / Cafu",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/64/Cafu_-_26.02.2026_-_Cerim%C3%B4nia_de_apresenta%C3%A7%C3%A3o_das_ta%C3%A7as_da_Copa_do_Mundo_de_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-20": {
+    "imageUrl": "/cards/football-20.jpg",
+    "title": "Gianluigi Buffon",
+    "source": "https://en.wikipedia.org/wiki/Gianluigi_Buffon",
+    "credit": "Wikimedia / Gianluigi Buffon",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Norway_Italy_-_June_2025_A_44_%28Gianluigi_Buffon%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-21": {
+    "imageUrl": "/cards/football-21.jpg",
+    "title": "Iker Casillas",
+    "source": "https://en.wikipedia.org/wiki/Iker_Casillas",
+    "credit": "Wikimedia / Iker Casillas",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Iker-Casillas-SportsTrade-2021-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-22": {
+    "imageUrl": "/cards/football-22.jpg",
+    "title": "David Beckham",
+    "source": "https://en.wikipedia.org/wiki/David_Beckham",
+    "credit": "Wikimedia / David Beckham",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/7/73/David_Beckham_UNICEF_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-23": {
+    "imageUrl": "/cards/football-23.jpg",
+    "title": "Kaká",
+    "source": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+    "credit": "Wikimedia / Kaká",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kak%C3%A1_visited_Stadium_St._Petersburg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-0": {
+    "imageUrl": "/cards/home-0.jpg",
+    "title": "Swimming pool",
+    "source": "https://en.wikipedia.org/wiki/Swimming_pool",
+    "credit": "Wikimedia / Swimming pool",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/92/Backyardpool.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-1": {
+    "imageUrl": "/cards/home-1.jpg",
+    "title": "Home cinema",
+    "source": "https://en.wikipedia.org/wiki/Home_cinema",
+    "credit": "Wikimedia / Home cinema",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/be/Dedicated_home_theater.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-2": {
+    "imageUrl": "/cards/home-2.jpg",
+    "title": "Library",
+    "source": "https://en.wikipedia.org/wiki/Library",
+    "credit": "Wikimedia / Library",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a3/SanDiegoCityCollegeLearningResource_-_bookshelf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-3": {
+    "imageUrl": "/cards/home-3.jpg",
+    "title": "Greenhouse",
+    "source": "https://en.wikipedia.org/wiki/Greenhouse",
+    "credit": "Wikimedia / Greenhouse",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Botanical_Garden_V.L._Komarov_Botanical_Institute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-4": {
+    "imageUrl": "/cards/home-4.jpg",
+    "title": "Sauna",
+    "source": "https://en.wikipedia.org/wiki/Sauna",
+    "credit": "Wikimedia / Sauna",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/50/Sauna_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-5": {
+    "imageUrl": "/cards/home-5.jpg",
+    "title": "Wine cellar",
+    "source": "https://en.wikipedia.org/wiki/Wine_cellar",
+    "credit": "Wikimedia / Wine cellar",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/65/Wine_cellar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-6": {
+    "imageUrl": "/cards/home-6.jpg",
+    "title": "Roof garden",
+    "source": "https://en.wikipedia.org/wiki/Roof_garden",
+    "credit": "Wikimedia / Roof garden",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/84/30_Rockefeller_Center_rooftop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-7": {
+    "imageUrl": "/cards/home-7.jpg",
+    "title": "Tree house",
+    "source": "https://en.wikipedia.org/wiki/Tree_house",
+    "credit": "Wikimedia / Tree house",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Arba_domo_en_la_parko_de_la_Ch%C3%A2teau_de_Langeais_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-8": {
+    "imageUrl": "/cards/home-8.jpg",
+    "title": "Conservatory (greenhouse)",
+    "source": "https://en.wikipedia.org/wiki/Conservatory_(greenhouse)",
+    "credit": "Wikimedia / Conservatory (greenhouse)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/61/Horniman_Museum_-_geograph.org.uk_-_1160684.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-9": {
+    "imageUrl": "/cards/home-9.jpg",
+    "title": "Japanese garden",
+    "source": "https://en.wikipedia.org/wiki/Japanese_garden",
+    "credit": "Wikimedia / Japanese garden",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/88/Saihouji-kokedera01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-10": {
+    "imageUrl": "/cards/home-10.jpg",
+    "title": "Billiard room",
+    "source": "https://en.wikipedia.org/wiki/Billiard_room",
+    "credit": "Wikimedia / Billiard room",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Franz_Heinrich_001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-11": {
+    "imageUrl": "/cards/home-11.jpg",
+    "title": "Bowling alley",
+    "source": "https://en.wikipedia.org/wiki/Bowling_alley",
+    "credit": "Wikimedia / Bowling alley",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/69/1892_Bowling_scene_-_Spalding%27s_Athletic_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-12": {
+    "imageUrl": "/cards/home-12.jpg",
+    "title": "Tennis court",
+    "source": "https://en.wikipedia.org/wiki/Tennis_court",
+    "credit": "Wikimedia / Tennis court",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Universityofbath_indoor_tennis_courts_arp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-13": {
+    "imageUrl": "/cards/home-13.jpg",
+    "title": "Basketball court",
+    "source": "https://en.wikipedia.org/wiki/Basketball_court",
+    "credit": "Wikimedia / Basketball court",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/88/Game_3_of_the_2006_NBA_Finals.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-14": {
+    "imageUrl": "/cards/home-14.jpg",
+    "title": "Recording studio",
+    "source": "https://en.wikipedia.org/wiki/Recording_studio",
+    "credit": "Wikimedia / Recording studio",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/e7/AugustRecordingSonJarochoWikiLearning020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-15": {
+    "imageUrl": "/cards/home-15.jpg",
+    "title": "Gym",
+    "source": "https://en.wikipedia.org/wiki/Gym",
+    "credit": "Wikimedia / Gym",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Amsterdam_-_Gymnasium_-_0591.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-16": {
+    "imageUrl": "/cards/home-16.jpg",
+    "title": "Fireplace",
+    "source": "https://en.wikipedia.org/wiki/Fireplace",
+    "credit": "Wikimedia / Fireplace",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Open_fireplace_with_icon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-17": {
+    "imageUrl": "/cards/home-17.jpg",
+    "title": "Aquarium",
+    "source": "https://en.wikipedia.org/wiki/Aquarium",
+    "credit": "Wikimedia / Aquarium",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Amaterske_akvarium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-18": {
+    "imageUrl": "/cards/home-18.jpg",
+    "title": "Kitchen",
+    "source": "https://en.wikipedia.org/wiki/Kitchen",
+    "credit": "Wikimedia / Kitchen",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Julie_child_kitchen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-19": {
+    "imageUrl": "/cards/home-19.jpg",
+    "title": "Walk-in closet",
+    "source": "https://en.wikipedia.org/wiki/Walk-in_closet",
+    "credit": "Wikimedia / Walk-in closet",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Sliding-wardrobe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-20": {
+    "imageUrl": "/cards/home-20.jpg",
+    "title": "Hot tub",
+    "source": "https://en.wikipedia.org/wiki/Hot_tub",
+    "credit": "Wikimedia / Hot tub",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Building_Fairs_Brno_2011_%28170%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-21": {
+    "imageUrl": "/cards/home-21.jpg",
+    "title": "Courtyard",
+    "source": "https://en.wikipedia.org/wiki/Courtyard",
+    "credit": "Wikimedia / Courtyard",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/93/Damascus_courtyard_of_Umayyad_Mosque_from_east_portico_8065.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-22": {
+    "imageUrl": "/cards/home-22.jpg",
+    "title": "Observatory",
+    "source": "https://en.wikipedia.org/wiki/Observatory",
+    "credit": "Wikimedia / Observatory",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Royal_observatory_Greenwich.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-23": {
+    "imageUrl": "/cards/home-23.jpg",
+    "title": "Orangery",
+    "source": "https://en.wikipedia.org/wiki/Orangery",
+    "credit": "Wikimedia / Orangery",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/ec/County_Cork_-_Fota_House-Orangery_-_20180910130154.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-24": {
+    "imageUrl": "/cards/home-24.jpg",
+    "title": "Pergola",
+    "source": "https://en.wikipedia.org/wiki/Pergola",
+    "credit": "Wikimedia / Pergola",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/99/Rose_Pergola_at_Kew_Gardens.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-25": {
+    "imageUrl": "/cards/home-25.jpg",
+    "title": "Cabana",
+    "source": "https://en.wikipedia.org/wiki/Cabana",
+    "credit": "Wikimedia / Cabana",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Cabana_%28structure%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-26": {
+    "imageUrl": "/cards/home-26.jpg",
+    "title": "Balcony",
+    "source": "https://en.wikipedia.org/wiki/Balcony",
+    "credit": "Wikimedia / Balcony",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Overzicht_van_het_bovenste_deel_van_de_voorgevel_met_dakkapel_%28kajuit%29_en_balkon_-_Groningen_-_20387674_-_RCE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-27": {
+    "imageUrl": "/cards/home-27.jpg",
+    "title": "Dining room",
+    "source": "https://en.wikipedia.org/wiki/Dining_room",
+    "credit": "Wikimedia / Dining room",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/38/Heiligengrabe%2C_Kloster_Stift_zum_Heiligengrabe%2C_Abtei%2C_Speiseraum_--_2017_--_7082-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-28": {
+    "imageUrl": "/cards/home-28.jpg",
+    "title": "Living room",
+    "source": "https://en.wikipedia.org/wiki/Living_room",
+    "credit": "Wikimedia / Living room",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/46/Sittingroom-edit1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "home-29": {
+    "imageUrl": "/cards/home-29.jpg",
+    "title": "Bedroom",
+    "source": "https://en.wikipedia.org/wiki/Bedroom",
+    "credit": "Wikimedia / Bedroom",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Berlin_Villa_Borsig_Tegel_asv2019-08_img09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-0": {
+    "imageUrl": "/cards/holiday-0.png",
+    "title": "Santorini",
+    "source": "https://en.wikipedia.org/wiki/Santorini",
+    "credit": "Wikimedia / Santorini",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/bf/2011_Dimos_Thiras.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-1": {
+    "imageUrl": "/cards/holiday-1.jpg",
+    "title": "Kyoto",
+    "source": "https://en.wikipedia.org/wiki/Kyoto",
+    "credit": "Wikimedia / Kyoto",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-2": {
+    "imageUrl": "/cards/holiday-2.png",
+    "title": "Maldives",
+    "source": "https://en.wikipedia.org/wiki/Maldives",
+    "credit": "Wikimedia / Maldives",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Flag_of_Maldives.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-3": {
+    "imageUrl": "/cards/holiday-3.png",
+    "title": "Bali",
+    "source": "https://en.wikipedia.org/wiki/Bali",
+    "credit": "Wikimedia / Bali",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/47/Bali_in_Indonesia_%28special_marker%29.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-4": {
+    "imageUrl": "/cards/holiday-4.jpg",
+    "title": "Paris",
+    "source": "https://en.wikipedia.org/wiki/Paris",
+    "credit": "Wikimedia / Paris",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-5": {
+    "imageUrl": "/cards/holiday-5.jpg",
+    "title": "Rome",
+    "source": "https://en.wikipedia.org/wiki/Rome",
+    "credit": "Wikimedia / Rome",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Trevi_Fountain%2C_Rome%2C_Italy_2_-_May_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-6": {
+    "imageUrl": "/cards/holiday-6.jpg",
+    "title": "New York City",
+    "source": "https://en.wikipedia.org/wiki/New_York_City",
+    "credit": "Wikimedia / New York City",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-7": {
+    "imageUrl": "/cards/holiday-7.jpg",
+    "title": "Dubai",
+    "source": "https://en.wikipedia.org/wiki/Dubai",
+    "credit": "Wikimedia / Dubai",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/c/c7/Burj_Khalifa_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-8": {
+    "imageUrl": "/cards/holiday-8.jpg",
+    "title": "Cappadocia",
+    "source": "https://en.wikipedia.org/wiki/Cappadocia",
+    "credit": "Wikimedia / Cappadocia",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/59/Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-9": {
+    "imageUrl": "/cards/holiday-9.jpg",
+    "title": "Bora Bora",
+    "source": "https://en.wikipedia.org/wiki/Bora_Bora",
+    "credit": "Wikimedia / Bora Bora",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Bora_Bora_ISS006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-10": {
+    "imageUrl": "/cards/holiday-10.jpg",
+    "title": "Machu Picchu",
+    "source": "https://en.wikipedia.org/wiki/Machu_Picchu",
+    "credit": "Wikimedia / Machu Picchu",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-11": {
+    "imageUrl": "/cards/holiday-11.jpg",
+    "title": "Banff National Park",
+    "source": "https://en.wikipedia.org/wiki/Banff_National_Park",
+    "credit": "Wikimedia / Banff National Park",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Moraine_Lake_17092005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-12": {
+    "imageUrl": "/cards/holiday-12.jpg",
+    "title": "Amalfi Coast",
+    "source": "https://en.wikipedia.org/wiki/Amalfi_Coast",
+    "credit": "Wikimedia / Amalfi Coast",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Amalfi_Coast_%28Italy%2C_October_2020%29_-_75_%2850558355441%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-13": {
+    "imageUrl": "/cards/holiday-13.jpg",
+    "title": "Reykjavík",
+    "source": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+    "credit": "Wikimedia / Reykjavík",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/04/Reykjav%C3%ADk%2C_view_from_Hallgr%C3%ADmskirkja_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-14": {
+    "imageUrl": "/cards/holiday-14.jpg",
+    "title": "Barcelona",
+    "source": "https://en.wikipedia.org/wiki/Barcelona",
+    "credit": "Wikimedia / Barcelona",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Evening_light_over_Barcelona.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-15": {
+    "imageUrl": "/cards/holiday-15.jpg",
+    "title": "Cape Town",
+    "source": "https://en.wikipedia.org/wiki/Cape_Town",
+    "credit": "Wikimedia / Cape Town",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Camps_bay_%2853460319478%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-16": {
+    "imageUrl": "/cards/holiday-16.jpg",
+    "title": "Sydney",
+    "source": "https://en.wikipedia.org/wiki/Sydney",
+    "credit": "Wikimedia / Sydney",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/53/Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-17": {
+    "imageUrl": "/cards/holiday-17.jpg",
+    "title": "Queenstown, New Zealand",
+    "source": "https://en.wikipedia.org/wiki/Queenstown,_New_Zealand",
+    "credit": "Wikimedia / Queenstown, New Zealand",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Queenstown_1_%288168013172%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-18": {
+    "imageUrl": "/cards/holiday-18.png",
+    "title": "Singapore",
+    "source": "https://en.wikipedia.org/wiki/Singapore",
+    "credit": "Wikimedia / Singapore",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/48/Flag_of_Singapore.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-19": {
+    "imageUrl": "/cards/holiday-19.jpg",
+    "title": "Petra",
+    "source": "https://en.wikipedia.org/wiki/Petra",
+    "credit": "Wikimedia / Petra",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Al_Deir_Petra.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-20": {
+    "imageUrl": "/cards/holiday-20.jpg",
+    "title": "Marrakesh",
+    "source": "https://en.wikipedia.org/wiki/Marrakesh",
+    "credit": "Wikimedia / Marrakesh",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/07/Marrakech%2C_Morocco_%285421595453%29_%285%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-21": {
+    "imageUrl": "/cards/holiday-21.jpg",
+    "title": "Venice",
+    "source": "https://en.wikipedia.org/wiki/Venice",
+    "credit": "Wikimedia / Venice",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Venezia_aerial_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-22": {
+    "imageUrl": "/cards/holiday-22.jpg",
+    "title": "Zermatt",
+    "source": "https://en.wikipedia.org/wiki/Zermatt",
+    "credit": "Wikimedia / Zermatt",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a0/1_zermatt_evening_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-23": {
+    "imageUrl": "/cards/holiday-23.png",
+    "title": "Seychelles",
+    "source": "https://en.wikipedia.org/wiki/Seychelles",
+    "credit": "Wikimedia / Seychelles",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Flag_of_Seychelles.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-24": {
+    "imageUrl": "/cards/holiday-24.jpg",
+    "title": "Lisbon",
+    "source": "https://en.wikipedia.org/wiki/Lisbon",
+    "credit": "Wikimedia / Lisbon",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Lisboa_-_Portugal_%2852597836992%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-25": {
+    "imageUrl": "/cards/holiday-25.jpg",
+    "title": "Istanbul",
+    "source": "https://en.wikipedia.org/wiki/Istanbul",
+    "credit": "Wikimedia / Istanbul",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-26": {
+    "imageUrl": "/cards/holiday-26.jpg",
+    "title": "Phuket (city)",
+    "source": "https://en.wikipedia.org/wiki/Phuket_(city)",
+    "credit": "Wikimedia / Phuket (city)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/2/25/Phuket_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-27": {
+    "imageUrl": "/cards/holiday-27.jpg",
+    "title": "Edinburgh",
+    "source": "https://en.wikipedia.org/wiki/Edinburgh",
+    "credit": "Wikimedia / Edinburgh",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Skyline_of_Edinburgh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-28": {
+    "imageUrl": "/cards/holiday-28.jpg",
+    "title": "Prague",
+    "source": "https://en.wikipedia.org/wiki/Prague",
+    "credit": "Wikimedia / Prague",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Prague_%286365119737%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "holiday-29": {
+    "imageUrl": "/cards/holiday-29.jpg",
+    "title": "Udaipur",
+    "source": "https://en.wikipedia.org/wiki/Udaipur",
+    "credit": "Wikimedia / Udaipur",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Evening_view%2C_City_Palace%2C_Udaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-0": {
+    "imageUrl": "/cards/movies-0.jpg",
+    "title": "Inception",
+    "source": "https://en.wikipedia.org/wiki/Inception",
+    "credit": "Wikimedia / Inception",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-1": {
+    "imageUrl": "/cards/movies-1.jpg",
+    "title": "Interstellar (film)",
+    "source": "https://en.wikipedia.org/wiki/Interstellar_(film)",
+    "credit": "Wikimedia / Interstellar (film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-2": {
+    "imageUrl": "/cards/movies-2.jpg",
+    "title": "The Dark Knight",
+    "source": "https://en.wikipedia.org/wiki/The_Dark_Knight",
+    "credit": "Wikimedia / The Dark Knight",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/1/1c/The_Dark_Knight_%282008_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-3": {
+    "imageUrl": "/cards/movies-3.jpg",
+    "title": "The Godfather",
+    "source": "https://en.wikipedia.org/wiki/The_Godfather",
+    "credit": "Wikimedia / The Godfather",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-4": {
+    "imageUrl": "/cards/movies-4.png",
+    "title": "Parasite (2019 film)",
+    "source": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+    "credit": "Wikimedia / Parasite (2019 film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/5/53/Parasite_%282019_film%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-5": {
+    "imageUrl": "/cards/movies-5.png",
+    "title": "Spirited Away",
+    "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+    "credit": "Wikimedia / Spirited Away",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/d/db/Spirited_Away_Japanese_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-6": {
+    "imageUrl": "/cards/movies-6.jpg",
+    "title": "Whiplash (2014 film)",
+    "source": "https://en.wikipedia.org/wiki/Whiplash_(2014_film)",
+    "credit": "Wikimedia / Whiplash (2014 film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/0/01/Whiplash_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-7": {
+    "imageUrl": "/cards/movies-7.png",
+    "title": "The Matrix",
+    "source": "https://en.wikipedia.org/wiki/The_Matrix",
+    "credit": "Wikimedia / The Matrix",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/d/db/The_Matrix.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-8": {
+    "imageUrl": "/cards/movies-8.png",
+    "title": "Gladiator (2000 film)",
+    "source": "https://en.wikipedia.org/wiki/Gladiator_(2000_film)",
+    "credit": "Wikimedia / Gladiator (2000 film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/f/fb/Gladiator_%282000_film_poster%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-9": {
+    "imageUrl": "/cards/movies-9.jpg",
+    "title": "Goodfellas",
+    "source": "https://en.wikipedia.org/wiki/Goodfellas",
+    "credit": "Wikimedia / Goodfellas",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/7/7b/Goodfellas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-10": {
+    "imageUrl": "/cards/movies-10.jpg",
+    "title": "Arrival (film)",
+    "source": "https://en.wikipedia.org/wiki/Arrival_(film)",
+    "credit": "Wikimedia / Arrival (film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/d/df/Arrival%2C_Movie_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-11": {
+    "imageUrl": "/cards/movies-11.jpg",
+    "title": "Dune (2021 film)",
+    "source": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
+    "credit": "Wikimedia / Dune (2021 film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/8/8e/Dune_%282021_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-12": {
+    "imageUrl": "/cards/movies-12.jpg",
+    "title": "The Prestige",
+    "source": "https://en.wikipedia.org/wiki/The_Prestige",
+    "credit": "Wikimedia / The Prestige",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/d/d2/Prestige_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-13": {
+    "imageUrl": "/cards/movies-13.jpg",
+    "title": "Fight Club",
+    "source": "https://en.wikipedia.org/wiki/Fight_Club",
+    "credit": "Wikimedia / Fight Club",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/f/fc/Fight_Club_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-14": {
+    "imageUrl": "/cards/movies-14.jpg",
+    "title": "Alien (film)",
+    "source": "https://en.wikipedia.org/wiki/Alien_(film)",
+    "credit": "Wikimedia / Alien (film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/c/c3/Alien_movie_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-15": {
+    "imageUrl": "/cards/movies-15.png",
+    "title": "Blade Runner",
+    "source": "https://en.wikipedia.org/wiki/Blade_Runner",
+    "credit": "Wikimedia / Blade Runner",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/9/9f/Blade_Runner_%281982_poster%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-17": {
+    "imageUrl": "/cards/movies-17.jpg",
+    "title": "Rocky",
+    "source": "https://en.wikipedia.org/wiki/Rocky",
+    "credit": "Wikimedia / Rocky",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/1/18/Rocky_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-18": {
+    "imageUrl": "/cards/movies-18.png",
+    "title": "Titanic (1997 film)",
+    "source": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+    "credit": "Wikimedia / Titanic (1997 film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/1/18/Titanic_%281997_film%29_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-19": {
+    "imageUrl": "/cards/movies-19.jpg",
+    "title": "Jurassic Park",
+    "source": "https://en.wikipedia.org/wiki/Jurassic_Park",
+    "credit": "Wikimedia / Jurassic Park",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/e/e7/Jurassic_Park_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-20": {
+    "imageUrl": "/cards/movies-20.jpg",
+    "title": "The Truman Show",
+    "source": "https://en.wikipedia.org/wiki/The_Truman_Show",
+    "credit": "Wikimedia / The Truman Show",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/c/cd/Trumanshow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-21": {
+    "imageUrl": "/cards/movies-21.jpg",
+    "title": "Coco (2017 film)",
+    "source": "https://en.wikipedia.org/wiki/Coco_(2017_film)",
+    "credit": "Wikimedia / Coco (2017 film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/9/98/Coco_%282017_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-22": {
+    "imageUrl": "/cards/movies-22.jpg",
+    "title": "Up (2009 film)",
+    "source": "https://en.wikipedia.org/wiki/Up_(2009_film)",
+    "credit": "Wikimedia / Up (2009 film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/0/05/Up_%282009_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "movies-23": {
+    "imageUrl": "/cards/movies-23.jpg",
+    "title": "WALL-E",
+    "source": "https://en.wikipedia.org/wiki/WALL-E",
+    "credit": "Wikimedia / WALL-E",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/4/4c/WALL-E_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "football-13": {
+    "imageUrl": "/cards/football-13.jpg",
+    "title": "Xavi (footballer, born 1980)",
+    "source": "https://en.wikipedia.org/wiki/Xavi_(footballer,_born_1980)",
+    "credit": "Wikimedia / Xavi (footballer, born 1980)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Xavi%2C_Persepolis_vs._Al_Sadd%2C_20190520_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-1": {
+    "imageUrl": "/cards/cartoons-1.png",
+    "title": "Scooby-Doo",
+    "source": "https://en.wikipedia.org/wiki/Scooby-Doo",
+    "credit": "Wikimedia / Scooby-Doo",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Scooby_doo_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-2": {
+    "imageUrl": "/cards/cartoons-2.png",
+    "title": "SpongeBob SquarePants",
+    "source": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
+    "credit": "Wikimedia / SpongeBob SquarePants",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/2/22/SpongeBob_SquarePants_logo_by_Nickelodeon.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-3": {
+    "imageUrl": "/cards/cartoons-3.jpg",
+    "title": "Doraemon",
+    "source": "https://en.wikipedia.org/wiki/Doraemon",
+    "credit": "Wikimedia / Doraemon",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/c/c8/Doraemon_volume_1_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-4": {
+    "imageUrl": "/cards/cartoons-4.png",
+    "title": "Shin-chan",
+    "source": "https://en.wikipedia.org/wiki/Shin-chan",
+    "credit": "Wikimedia / Shin-chan",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/c/c8/Shin-chan_anime.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-5": {
+    "imageUrl": "/cards/cartoons-5.png",
+    "title": "Ben 10",
+    "source": "https://en.wikipedia.org/wiki/Ben_10",
+    "credit": "Wikimedia / Ben 10",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ben_10_reboot_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-7": {
+    "imageUrl": "/cards/cartoons-7.png",
+    "title": "Dexter's Laboratory",
+    "source": "https://en.wikipedia.org/wiki/Dexter%27s_Laboratory",
+    "credit": "Wikimedia / Dexter's Laboratory",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Dexter-logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-8": {
+    "imageUrl": "/cards/cartoons-8.png",
+    "title": "Courage the Cowardly Dog",
+    "source": "https://en.wikipedia.org/wiki/Courage_the_Cowardly_Dog",
+    "credit": "Wikimedia / Courage the Cowardly Dog",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/13/Courage_The_Cowardly_Dog_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-9": {
+    "imageUrl": "/cards/cartoons-9.png",
+    "title": "Johnny Bravo",
+    "source": "https://en.wikipedia.org/wiki/Johnny_Bravo",
+    "credit": "Wikimedia / Johnny Bravo",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/be/Johnny_Bravo_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-10": {
+    "imageUrl": "/cards/cartoons-10.png",
+    "title": "Looney Tunes",
+    "source": "https://en.wikipedia.org/wiki/Looney_Tunes",
+    "credit": "Wikimedia / Looney Tunes",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Looney_Tunes_2024.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-11": {
+    "imageUrl": "/cards/cartoons-11.png",
+    "title": "The Flintstones",
+    "source": "https://en.wikipedia.org/wiki/The_Flintstones",
+    "credit": "Wikimedia / The Flintstones",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_Flintstones_official_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-12": {
+    "imageUrl": "/cards/cartoons-12.png",
+    "title": "The Jetsons",
+    "source": "https://en.wikipedia.org/wiki/The_Jetsons",
+    "credit": "Wikimedia / The Jetsons",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/8f/The_Jetsons_%28television_series_logo%29.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-13": {
+    "imageUrl": "/cards/cartoons-13.png",
+    "title": "Popeye",
+    "source": "https://en.wikipedia.org/wiki/Popeye",
+    "credit": "Wikimedia / Popeye",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/2/26/Popeye_transparent.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-16": {
+    "imageUrl": "/cards/cartoons-16.jpg",
+    "title": "The Pink Panther Show",
+    "source": "https://en.wikipedia.org/wiki/The_Pink_Panther_Show",
+    "credit": "Wikimedia / The Pink Panther Show",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/b/b6/Pp_show_03.JPEG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-17": {
+    "imageUrl": "/cards/cartoons-17.png",
+    "title": "Phineas and Ferb",
+    "source": "https://en.wikipedia.org/wiki/Phineas_and_Ferb",
+    "credit": "Wikimedia / Phineas and Ferb",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/6/6e/Phineas_and_Ferb_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-18": {
+    "imageUrl": "/cards/cartoons-18.png",
+    "title": "Kim Possible",
+    "source": "https://en.wikipedia.org/wiki/Kim_Possible",
+    "credit": "Wikimedia / Kim Possible",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Kim_Possible_%28Disney_television_logo%29.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-19": {
+    "imageUrl": "/cards/cartoons-19.png",
+    "title": "Adventure Time",
+    "source": "https://en.wikipedia.org/wiki/Adventure_Time",
+    "credit": "Wikimedia / Adventure Time",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/3/37/Adventure_Time_-_Title_card.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-20": {
+    "imageUrl": "/cards/cartoons-20.png",
+    "title": "Gravity Falls",
+    "source": "https://en.wikipedia.org/wiki/Gravity_Falls",
+    "credit": "Wikimedia / Gravity Falls",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/c/c2/Gravity_Falls_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-21": {
+    "imageUrl": "/cards/cartoons-21.png",
+    "title": "Avatar: The Last Airbender",
+    "source": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender",
+    "credit": "Wikimedia / Avatar: The Last Airbender",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Avatar_The_Last_Airbender_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-22": {
+    "imageUrl": "/cards/cartoons-22.png",
+    "title": "The Fairly OddParents",
+    "source": "https://en.wikipedia.org/wiki/The_Fairly_OddParents",
+    "credit": "Wikimedia / The Fairly OddParents",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/5/55/The_Fairly_OddParents_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-23": {
+    "imageUrl": "/cards/cartoons-23.png",
+    "title": "Teen Titans (TV series)",
+    "source": "https://en.wikipedia.org/wiki/Teen_Titans_(TV_series)",
+    "credit": "Wikimedia / Teen Titans (TV series)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Teen_Titans.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-0": {
+    "imageUrl": "/cards/superheroes-0.png",
+    "title": "Superman",
+    "source": "https://en.wikipedia.org/wiki/Superman",
+    "credit": "Wikimedia / Superman",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/3/35/Supermanflying.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-1": {
+    "imageUrl": "/cards/superheroes-1.jpg",
+    "title": "Batman",
+    "source": "https://en.wikipedia.org/wiki/Batman",
+    "credit": "Wikimedia / Batman",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/c/c7/Batman_Infobox.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-2": {
+    "imageUrl": "/cards/superheroes-2.jpg",
+    "title": "Wonder Woman",
+    "source": "https://en.wikipedia.org/wiki/Wonder_Woman",
+    "credit": "Wikimedia / Wonder Woman",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/6/6b/Wonder_Woman_750.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-3": {
+    "imageUrl": "/cards/superheroes-3.png",
+    "title": "Spider-Man",
+    "source": "https://en.wikipedia.org/wiki/Spider-Man",
+    "credit": "Wikimedia / Spider-Man",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/2/21/Web_of_Spider-Man_Vol_1_129-1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-4": {
+    "imageUrl": "/cards/superheroes-4.png",
+    "title": "Iron Man",
+    "source": "https://en.wikipedia.org/wiki/Iron_Man",
+    "credit": "Wikimedia / Iron Man",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/4/47/Iron_Man_%28circa_2018%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-6": {
+    "imageUrl": "/cards/superheroes-6.png",
+    "title": "Thor (Marvel Comics)",
+    "source": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)",
+    "credit": "Wikimedia / Thor (Marvel Comics)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/1/1a/Thor_%28Marvel_Comics%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-7": {
+    "imageUrl": "/cards/superheroes-7.png",
+    "title": "Hulk",
+    "source": "https://en.wikipedia.org/wiki/Hulk",
+    "credit": "Wikimedia / Hulk",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/a/aa/Hulk_%28circa_2019%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-8": {
+    "imageUrl": "/cards/superheroes-8.png",
+    "title": "Black Panther (character)",
+    "source": "https://en.wikipedia.org/wiki/Black_Panther_(character)",
+    "credit": "Wikimedia / Black Panther (character)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/f/f7/Black_Panther_%28T%27Challa%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-9": {
+    "imageUrl": "/cards/superheroes-9.jpg",
+    "title": "Doctor Strange",
+    "source": "https://en.wikipedia.org/wiki/Doctor_Strange",
+    "credit": "Wikimedia / Doctor Strange",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/4/4f/Doctor_Strange_Vol_4_2_Ross_Variant_Textless.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-10": {
+    "imageUrl": "/cards/superheroes-10.jpg",
+    "title": "Black Widow (Natasha Romanova)",
+    "source": "https://en.wikipedia.org/wiki/Black_Widow_(Natasha_Romanova)",
+    "credit": "Wikimedia / Black Widow (Natasha Romanova)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/3/37/Natasha_Romanova_incarnations.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-11": {
+    "imageUrl": "/cards/superheroes-11.webp",
+    "title": "Hawkeye (Clint Barton)",
+    "source": "https://en.wikipedia.org/wiki/Hawkeye_(Clint_Barton)",
+    "credit": "Wikimedia / Hawkeye (Clint Barton)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/1/1b/Hawkeye_%28circa_2022%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-12": {
+    "imageUrl": "/cards/superheroes-12.jpg",
+    "title": "Scarlet Witch",
+    "source": "https://en.wikipedia.org/wiki/Scarlet_Witch",
+    "credit": "Wikimedia / Scarlet Witch",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/e/ec/Scarlet_Witch_Various_incarnations_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-13": {
+    "imageUrl": "/cards/superheroes-13.png",
+    "title": "Vision (Marvel Comics)",
+    "source": "https://en.wikipedia.org/wiki/Vision_(Marvel_Comics)",
+    "credit": "Wikimedia / Vision (Marvel Comics)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/3/3d/Vision_%28Marvel_Comics%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-14": {
+    "imageUrl": "/cards/superheroes-14.jpg",
+    "title": "Ant-Man (Scott Lang)",
+    "source": "https://en.wikipedia.org/wiki/Ant-Man_(Scott_Lang)",
+    "credit": "Wikimedia / Ant-Man (Scott Lang)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/3/38/Ant-Man_%28Scott_Lang%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-15": {
+    "imageUrl": "/cards/superheroes-15.jpg",
+    "title": "Wasp (character)",
+    "source": "https://en.wikipedia.org/wiki/Wasp_(character)",
+    "credit": "Wikimedia / Wasp (character)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/c/c0/AVEN071.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-16": {
+    "imageUrl": "/cards/superheroes-16.jpg",
+    "title": "Carol Danvers",
+    "source": "https://en.wikipedia.org/wiki/Carol_Danvers",
+    "credit": "Wikimedia / Carol Danvers",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/0/02/Carol_Danvers_-_%28evolution%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-17": {
+    "imageUrl": "/cards/superheroes-17.jpg",
+    "title": "Wolverine (character)",
+    "source": "https://en.wikipedia.org/wiki/Wolverine_(character)",
+    "credit": "Wikimedia / Wolverine (character)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/d/d3/Wolverine_%28circa_2024%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-18": {
+    "imageUrl": "/cards/superheroes-18.png",
+    "title": "Deadpool",
+    "source": "https://en.wikipedia.org/wiki/Deadpool",
+    "credit": "Wikimedia / Deadpool",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/c/ca/Deadpool.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-19": {
+    "imageUrl": "/cards/superheroes-19.png",
+    "title": "Storm (Marvel Comics)",
+    "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
+    "credit": "Wikimedia / Storm (Marvel Comics)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/3/34/Storm_%28Ororo_Munroe%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-20": {
+    "imageUrl": "/cards/superheroes-20.png",
+    "title": "Aquaman",
+    "source": "https://en.wikipedia.org/wiki/Aquaman",
+    "credit": "Wikimedia / Aquaman",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/9/9d/Aquaman_Rebirth_1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-21": {
+    "imageUrl": "/cards/superheroes-21.png",
+    "title": "Barry Allen",
+    "source": "https://en.wikipedia.org/wiki/Barry_Allen",
+    "credit": "Wikimedia / Barry Allen",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/b/b7/Flash_%28Barry_Allen%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-22": {
+    "imageUrl": "/cards/superheroes-22.png",
+    "title": "Hal Jordan",
+    "source": "https://en.wikipedia.org/wiki/Hal_Jordan",
+    "credit": "Wikimedia / Hal Jordan",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/9/90/Green_Lantern_%28Hal_Jordan%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-23": {
+    "imageUrl": "/cards/superheroes-23.png",
+    "title": "Shazam (DC Comics)",
+    "source": "https://en.wikipedia.org/wiki/Shazam_(DC_Comics)",
+    "credit": "Wikimedia / Shazam (DC Comics)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/d/d5/Billy_Batson%2C_Shazam_Captain_Marvel_%28Modern%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-0": {
+    "imageUrl": "/cards/indianfood-0.jpg",
+    "title": "Panipuri",
+    "source": "https://en.wikipedia.org/wiki/Panipuri",
+    "credit": "Wikimedia / Panipuri",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Pani_Puri1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-1": {
+    "imageUrl": "/cards/indianfood-1.jpg",
+    "title": "Chaat",
+    "source": "https://en.wikipedia.org/wiki/Chaat",
+    "credit": "Wikimedia / Chaat",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Dahi_puri%2C_Doi_phuchka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-2": {
+    "imageUrl": "/cards/indianfood-2.jpg",
+    "title": "Samosa",
+    "source": "https://en.wikipedia.org/wiki/Samosa",
+    "credit": "Wikimedia / Samosa",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Samosas%2C_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_%2801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-3": {
+    "imageUrl": "/cards/indianfood-3.jpg",
+    "title": "Vada pav",
+    "source": "https://en.wikipedia.org/wiki/Vada_pav",
+    "credit": "Wikimedia / Vada pav",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Vada_Pav-Indian_street_food.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-4": {
+    "imageUrl": "/cards/indianfood-4.jpg",
+    "title": "Pav bhaji",
+    "source": "https://en.wikipedia.org/wiki/Pav_bhaji",
+    "credit": "Wikimedia / Pav bhaji",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bambayya_Pav_bhaji.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-5": {
+    "imageUrl": "/cards/indianfood-5.jpg",
+    "title": "Dosa (food)",
+    "source": "https://en.wikipedia.org/wiki/Dosa_(food)",
+    "credit": "Wikimedia / Dosa (food)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Dosa_at_Sri_Ganesha_Restauran%2C_Bangkok_%2844570742744%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-6": {
+    "imageUrl": "/cards/indianfood-6.jpg",
+    "title": "Idli",
+    "source": "https://en.wikipedia.org/wiki/Idli",
+    "credit": "Wikimedia / Idli",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/11/Idli_Sambar.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-7": {
+    "imageUrl": "/cards/indianfood-7.jpg",
+    "title": "Medu vada",
+    "source": "https://en.wikipedia.org/wiki/Medu_vada",
+    "credit": "Wikimedia / Medu vada",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Medu_Vada.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-8": {
+    "imageUrl": "/cards/indianfood-8.jpg",
+    "title": "Masala dosa",
+    "source": "https://en.wikipedia.org/wiki/Masala_dosa",
+    "credit": "Wikimedia / Masala dosa",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Masala_Dosa_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-9": {
+    "imageUrl": "/cards/indianfood-9.jpg",
+    "title": "Uttapam",
+    "source": "https://en.wikipedia.org/wiki/Uttapam",
+    "credit": "Wikimedia / Uttapam",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Mini_Uttappam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-10": {
+    "imageUrl": "/cards/indianfood-10.jpg",
+    "title": "Chole bhature",
+    "source": "https://en.wikipedia.org/wiki/Chole_bhature",
+    "credit": "Wikimedia / Chole bhature",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Chole_Bhature_from_Nagpur.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-11": {
+    "imageUrl": "/cards/indianfood-11.jpg",
+    "title": "Rajma",
+    "source": "https://en.wikipedia.org/wiki/Rajma",
+    "credit": "Wikimedia / Rajma",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/37/Rajma_Masala_%2832081557778%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-12": {
+    "imageUrl": "/cards/indianfood-12.jpg",
+    "title": "Dal makhani",
+    "source": "https://en.wikipedia.org/wiki/Dal_makhani",
+    "credit": "Wikimedia / Dal makhani",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/69/Punjabi_style_Dal_Makhani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-13": {
+    "imageUrl": "/cards/indianfood-13.jpg",
+    "title": "Palak paneer",
+    "source": "https://en.wikipedia.org/wiki/Palak_paneer",
+    "credit": "Wikimedia / Palak paneer",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Palakpaneer_Rayagada_Odisha_0009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-14": {
+    "imageUrl": "/cards/indianfood-14.jpg",
+    "title": "Shahi paneer",
+    "source": "https://en.wikipedia.org/wiki/Shahi_paneer",
+    "credit": "Wikimedia / Shahi paneer",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Shahi_panner.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-15": {
+    "imageUrl": "/cards/indianfood-15.jpg",
+    "title": "Butter chicken",
+    "source": "https://en.wikipedia.org/wiki/Butter_chicken",
+    "credit": "Wikimedia / Butter chicken",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/41/Butter_Chicken_%26_Butter_Naan_-_Home_-_Chandigarh_-_India_-_0006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-16": {
+    "imageUrl": "/cards/indianfood-16.jpg",
+    "title": "Chicken tikka",
+    "source": "https://en.wikipedia.org/wiki/Chicken_tikka",
+    "credit": "Wikimedia / Chicken tikka",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Tandoorimumbai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-17": {
+    "imageUrl": "/cards/indianfood-17.jpg",
+    "title": "Rogan josh",
+    "source": "https://en.wikipedia.org/wiki/Rogan_josh",
+    "credit": "Wikimedia / Rogan josh",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/67/Rogan_Josh_Kashmiri.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-18": {
+    "imageUrl": "/cards/indianfood-18.jpg",
+    "title": "Hyderabadi biryani",
+    "source": "https://en.wikipedia.org/wiki/Hyderabadi_biryani",
+    "credit": "Wikimedia / Hyderabadi biryani",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hyderabadi_Chicken_Biryani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-19": {
+    "imageUrl": "/cards/indianfood-19.jpg",
+    "title": "Dhokla",
+    "source": "https://en.wikipedia.org/wiki/Dhokla",
+    "credit": "Wikimedia / Dhokla",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/65/Dhokla_on_Gujrart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-20": {
+    "imageUrl": "/cards/indianfood-20.jpg",
+    "title": "Kachori",
+    "source": "https://en.wikipedia.org/wiki/Kachori",
+    "credit": "Wikimedia / Kachori",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Rajasthani_Raj_Kachori.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-21": {
+    "imageUrl": "/cards/indianfood-21.jpg",
+    "title": "Jalebi",
+    "source": "https://en.wikipedia.org/wiki/Jalebi",
+    "credit": "Wikimedia / Jalebi",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/96/Basavanagudi_Kadalekai_Parishe_%282025%29_Bangalore_%2886%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-22": {
+    "imageUrl": "/cards/indianfood-22.jpg",
+    "title": "Gulab jamun",
+    "source": "https://en.wikipedia.org/wiki/Gulab_jamun",
+    "credit": "Wikimedia / Gulab jamun",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Gulab-jamun-wallpaper-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "indianfood-23": {
+    "imageUrl": "/cards/indianfood-23.jpg",
+    "title": "Rasgulla",
+    "source": "https://en.wikipedia.org/wiki/Rasgulla",
+    "credit": "Wikimedia / Rasgulla",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/53/Bengali_Sponge_Roshogolla_in_date_palm_jaggery_syrup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-0": {
+    "imageUrl": "/cards/bollywood-0.jpg",
+    "title": "3 Idiots",
+    "source": "https://en.wikipedia.org/wiki/3_Idiots",
+    "credit": "Wikimedia / 3 Idiots",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/d/df/3_idiots_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-1": {
+    "imageUrl": "/cards/bollywood-1.jpg",
+    "title": "Sholay",
+    "source": "https://en.wikipedia.org/wiki/Sholay",
+    "credit": "Wikimedia / Sholay",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/5/52/Sholay-poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-2": {
+    "imageUrl": "/cards/bollywood-2.jpg",
+    "title": "Dilwale Dulhania Le Jayenge",
+    "source": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge",
+    "credit": "Wikimedia / Dilwale Dulhania Le Jayenge",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/8/80/Dilwale_Dulhania_Le_Jayenge_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-3": {
+    "imageUrl": "/cards/bollywood-3.jpg",
+    "title": "Lagaan",
+    "source": "https://en.wikipedia.org/wiki/Lagaan",
+    "credit": "Wikimedia / Lagaan",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/b/b6/Lagaan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-5": {
+    "imageUrl": "/cards/bollywood-5.jpg",
+    "title": "Zindagi Na Milegi Dobara",
+    "source": "https://en.wikipedia.org/wiki/Zindagi_Na_Milegi_Dobara",
+    "credit": "Wikimedia / Zindagi Na Milegi Dobara",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/1/17/Zindagi_Na_Milegi_Dobara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-6": {
+    "imageUrl": "/cards/bollywood-6.jpg",
+    "title": "Yeh Jawaani Hai Deewani",
+    "source": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani",
+    "credit": "Wikimedia / Yeh Jawaani Hai Deewani",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/1/15/Yeh_jawani_hai_deewani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-7": {
+    "imageUrl": "/cards/bollywood-7.jpg",
+    "title": "Queen (2013 film)",
+    "source": "https://en.wikipedia.org/wiki/Queen_(2013_film)",
+    "credit": "Wikimedia / Queen (2013 film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/4/45/QueenMoviePoster7thMarch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-8": {
+    "imageUrl": "/cards/bollywood-8.jpg",
+    "title": "Andhadhun",
+    "source": "https://en.wikipedia.org/wiki/Andhadhun",
+    "credit": "Wikimedia / Andhadhun",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/4/47/Andhadhun_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-9": {
+    "imageUrl": "/cards/bollywood-9.jpg",
+    "title": "Gully Boy",
+    "source": "https://en.wikipedia.org/wiki/Gully_Boy",
+    "credit": "Wikimedia / Gully Boy",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/0/07/Gully_Boy_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-10": {
+    "imageUrl": "/cards/bollywood-10.jpg",
+    "title": "Swades",
+    "source": "https://en.wikipedia.org/wiki/Swades",
+    "credit": "Wikimedia / Swades",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/8/85/Swades_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-11": {
+    "imageUrl": "/cards/bollywood-11.png",
+    "title": "Taare Zameen Par",
+    "source": "https://en.wikipedia.org/wiki/Taare_Zameen_Par",
+    "credit": "Wikimedia / Taare Zameen Par",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/b/b4/Taare_Zameen_Par_Like_Stars_on_Earth_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-12": {
+    "imageUrl": "/cards/bollywood-12.jpg",
+    "title": "Chak De! India",
+    "source": "https://en.wikipedia.org/wiki/Chak_De!_India",
+    "credit": "Wikimedia / Chak De! India",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/0/0c/Chak_De%21_India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-13": {
+    "imageUrl": "/cards/bollywood-13.jpg",
+    "title": "Bajrangi Bhaijaan",
+    "source": "https://en.wikipedia.org/wiki/Bajrangi_Bhaijaan",
+    "credit": "Wikimedia / Bajrangi Bhaijaan",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/d/dd/Bajrangi_Bhaijaan_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-14": {
+    "imageUrl": "/cards/bollywood-14.jpg",
+    "title": "Dil Chahta Hai",
+    "source": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+    "credit": "Wikimedia / Dil Chahta Hai",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/d/db/Dil_Chahta_Hai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-15": {
+    "imageUrl": "/cards/bollywood-15.jpg",
+    "title": "Hera Pheri (2000 film)",
+    "source": "https://en.wikipedia.org/wiki/Hera_Pheri_(2000_film)",
+    "credit": "Wikimedia / Hera Pheri (2000 film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/a/a5/Hera_Pheri_2000_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-16": {
+    "imageUrl": "/cards/bollywood-16.jpg",
+    "title": "Munna Bhai M.B.B.S.",
+    "source": "https://en.wikipedia.org/wiki/Munna_Bhai_M.B.B.S.",
+    "credit": "Wikimedia / Munna Bhai M.B.B.S.",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/8/84/Munna_Bhai_M.B.B.S._poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-17": {
+    "imageUrl": "/cards/bollywood-17.jpg",
+    "title": "Lage Raho Munna Bhai",
+    "source": "https://en.wikipedia.org/wiki/Lage_Raho_Munna_Bhai",
+    "credit": "Wikimedia / Lage Raho Munna Bhai",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/3/35/Lage_raho_munna_bhai.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-18": {
+    "imageUrl": "/cards/bollywood-18.jpg",
+    "title": "Jab We Met",
+    "source": "https://en.wikipedia.org/wiki/Jab_We_Met",
+    "credit": "Wikimedia / Jab We Met",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/9/9f/Jab_We_Met_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-19": {
+    "imageUrl": "/cards/bollywood-19.jpg",
+    "title": "Barfi!",
+    "source": "https://en.wikipedia.org/wiki/Barfi!",
+    "credit": "Wikimedia / Barfi!",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/2/2e/Barfi%21_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-20": {
+    "imageUrl": "/cards/bollywood-20.jpg",
+    "title": "Kahaani",
+    "source": "https://en.wikipedia.org/wiki/Kahaani",
+    "credit": "Wikimedia / Kahaani",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/f/f2/Kahaani_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-21": {
+    "imageUrl": "/cards/bollywood-21.jpg",
+    "title": "Drishyam (2015 film)",
+    "source": "https://en.wikipedia.org/wiki/Drishyam_(2015_film)",
+    "credit": "Wikimedia / Drishyam (2015 film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/8/8a/Drishyam_2015_film.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-22": {
+    "imageUrl": "/cards/bollywood-22.jpg",
+    "title": "Om Shanti Om",
+    "source": "https://en.wikipedia.org/wiki/Om_Shanti_Om",
+    "credit": "Wikimedia / Om Shanti Om",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/4/41/Om_Shanti_Om.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "bollywood-23": {
+    "imageUrl": "/cards/bollywood-23.jpg",
+    "title": "Kabhi Khushi Kabhie Gham",
+    "source": "https://en.wikipedia.org/wiki/Kabhi_Khushi_Kabhie_Gham",
+    "credit": "Wikimedia / Kabhi Khushi Kabhie Gham",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/4/4d/Kabhi_Khushi_Kabhie_Gham..._poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-0": {
+    "imageUrl": "/cards/cricket-0.jpg",
+    "title": "Sachin Tendulkar",
+    "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+    "credit": "Wikimedia / Sachin Tendulkar",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/3e/The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit%2826271019082%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-1": {
+    "imageUrl": "/cards/cricket-1.jpg",
+    "title": "Virat Kohli",
+    "source": "https://en.wikipedia.org/wiki/Virat_Kohli",
+    "credit": "Wikimedia / Virat Kohli",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Virat_Kohli_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-2": {
+    "imageUrl": "/cards/cricket-2.jpg",
+    "title": "MS Dhoni",
+    "source": "https://en.wikipedia.org/wiki/MS_Dhoni",
+    "credit": "Wikimedia / MS Dhoni",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/d/d5/MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-3": {
+    "imageUrl": "/cards/cricket-3.jpg",
+    "title": "Rohit Sharma",
+    "source": "https://en.wikipedia.org/wiki/Rohit_Sharma",
+    "credit": "Wikimedia / Rohit Sharma",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-4": {
+    "imageUrl": "/cards/cricket-4.jpg",
+    "title": "Jasprit Bumrah",
+    "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah",
+    "credit": "Wikimedia / Jasprit Bumrah",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/02/Jasprit_Bumrah_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-5": {
+    "imageUrl": "/cards/cricket-5.jpg",
+    "title": "Kapil Dev",
+    "source": "https://en.wikipedia.org/wiki/Kapil_Dev",
+    "credit": "Wikimedia / Kapil Dev",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/88/Kapil_Dev_at_Equation_sports_auction_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-6": {
+    "imageUrl": "/cards/cricket-6.jpg",
+    "title": "Sunil Gavaskar",
+    "source": "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+    "credit": "Wikimedia / Sunil Gavaskar",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Anu_Ranjan%2C_Amruta_Fadnavis%2C_Sunil_Gavaskar%2C_Shashi_Ranjan_graces_the_Gr8_Beti_event_%2802%29_%28cropped_-_Gavaskar%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-7": {
+    "imageUrl": "/cards/cricket-7.jpg",
+    "title": "Rahul Dravid",
+    "source": "https://en.wikipedia.org/wiki/Rahul_Dravid",
+    "credit": "Wikimedia / Rahul Dravid",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/17/Rahul_Dravid_in_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-8": {
+    "imageUrl": "/cards/cricket-8.jpg",
+    "title": "Sourav Ganguly",
+    "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly",
+    "credit": "Wikimedia / Sourav Ganguly",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/35/Sourav_Ganguly_%28late_2010s%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-9": {
+    "imageUrl": "/cards/cricket-9.jpg",
+    "title": "Yuvraj Singh",
+    "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh",
+    "credit": "Wikimedia / Yuvraj Singh",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/81/Yuvraj_Singh_appointed_as_Ulysse_Nardin_watch_brand_ambassador.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-10": {
+    "imageUrl": "/cards/cricket-10.jpg",
+    "title": "Virender Sehwag",
+    "source": "https://en.wikipedia.org/wiki/Virender_Sehwag",
+    "credit": "Wikimedia / Virender Sehwag",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Virender_Sehwag_at_the_NDTV_Marks_for_Sports_event_13.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-11": {
+    "imageUrl": "/cards/cricket-11.jpg",
+    "title": "Anil Kumble",
+    "source": "https://en.wikipedia.org/wiki/Anil_Kumble",
+    "credit": "Wikimedia / Anil Kumble",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/d/de/Anil_Kumble_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-12": {
+    "imageUrl": "/cards/cricket-12.jpg",
+    "title": "Ravichandran Ashwin",
+    "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin",
+    "credit": "Wikimedia / Ravichandran Ashwin",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/d/da/The_Minister_of_State_for_Youth_Affairs_and_Sports_%28Independent_Charge%29%2C_Shri_Sarbananda_Sonowal_conferring_the_Arjuna_Award_on_cricketer_Ravichandran_Ashwin%2C_in_New_Delhi_on_July_31%2C_2015_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-13": {
+    "imageUrl": "/cards/cricket-13.jpg",
+    "title": "Ravindra Jadeja",
+    "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja",
+    "credit": "Wikimedia / Ravindra Jadeja",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/2/2c/PM_Shri_Narendra_Modi_with_Ravindra_Jadeja_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-14": {
+    "imageUrl": "/cards/cricket-14.jpg",
+    "title": "Hardik Pandya",
+    "source": "https://en.wikipedia.org/wiki/Hardik_Pandya",
+    "credit": "Wikimedia / Hardik Pandya",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Hardik_Pandya_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-15": {
+    "imageUrl": "/cards/cricket-15.jpg",
+    "title": "Suresh Raina",
+    "source": "https://en.wikipedia.org/wiki/Suresh_Raina",
+    "credit": "Wikimedia / Suresh Raina",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Suresh_Raina_grace_the_%27Salaam_Sachin%27_conclave.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-16": {
+    "imageUrl": "/cards/cricket-16.jpg",
+    "title": "AB de Villiers",
+    "source": "https://en.wikipedia.org/wiki/AB_de_Villiers",
+    "credit": "Wikimedia / AB de Villiers",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/40/AB_de_Villiers_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-17": {
+    "imageUrl": "/cards/cricket-17.jpg",
+    "title": "Chris Gayle",
+    "source": "https://en.wikipedia.org/wiki/Chris_Gayle",
+    "credit": "Wikimedia / Chris Gayle",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Two_views_of_Chris_Gayle_%2848020785077%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-18": {
+    "imageUrl": "/cards/cricket-18.jpg",
+    "title": "Brian Lara",
+    "source": "https://en.wikipedia.org/wiki/Brian_Lara",
+    "credit": "Wikimedia / Brian Lara",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/92/Brian_Lara_at_2012_Mumbai_Marathon_pre_bash.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-19": {
+    "imageUrl": "/cards/cricket-19.jpg",
+    "title": "Shane Warne",
+    "source": "https://en.wikipedia.org/wiki/Shane_Warne",
+    "credit": "Wikimedia / Shane Warne",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Shane_Warne_February_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-20": {
+    "imageUrl": "/cards/cricket-20.jpg",
+    "title": "Muttiah Muralitharan",
+    "source": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan",
+    "credit": "Wikimedia / Muttiah Muralitharan",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Photograph_of_Muttiah_Muralitharan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-21": {
+    "imageUrl": "/cards/cricket-21.jpg",
+    "title": "Ricky Ponting",
+    "source": "https://en.wikipedia.org/wiki/Ricky_Ponting",
+    "credit": "Wikimedia / Ricky Ponting",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/49/Ricky_Ponting_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-22": {
+    "imageUrl": "/cards/cricket-22.jpg",
+    "title": "Jacques Kallis",
+    "source": "https://en.wikipedia.org/wiki/Jacques_Kallis",
+    "credit": "Wikimedia / Jacques Kallis",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Jacques_Kallis_6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cricket-23": {
+    "imageUrl": "/cards/cricket-23.jpg",
+    "title": "Kumar Sangakkara",
+    "source": "https://en.wikipedia.org/wiki/Kumar_Sangakkara",
+    "credit": "Wikimedia / Kumar Sangakkara",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Kumar_Sangakkara_bat_in_hand.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-0": {
+    "imageUrl": "/cards/india-0.jpg",
+    "title": "Jaipur",
+    "source": "https://en.wikipedia.org/wiki/Jaipur",
+    "credit": "Wikimedia / Jaipur",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-1": {
+    "imageUrl": "/cards/india-1.jpg",
+    "title": "Jodhpur",
+    "source": "https://en.wikipedia.org/wiki/Jodhpur",
+    "credit": "Wikimedia / Jodhpur",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/99/Mehrangarh_Fort_sanhita.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-2": {
+    "imageUrl": "/cards/india-2.jpg",
+    "title": "Jaisalmer",
+    "source": "https://en.wikipedia.org/wiki/Jaisalmer",
+    "credit": "Wikimedia / Jaisalmer",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/46/Jaisalmer_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-3": {
+    "imageUrl": "/cards/india-3.jpg",
+    "title": "Agra",
+    "source": "https://en.wikipedia.org/wiki/Agra",
+    "credit": "Wikimedia / Agra",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/68/Taj_Mahal%2C_Agra%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-4": {
+    "imageUrl": "/cards/india-4.jpg",
+    "title": "Varanasi",
+    "source": "https://en.wikipedia.org/wiki/Varanasi",
+    "credit": "Wikimedia / Varanasi",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Varanasi%2C_India%2C_Ghats%2C_Cremation_ceremony_in_progress.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-5": {
+    "imageUrl": "/cards/india-5.jpg",
+    "title": "Rishikesh",
+    "source": "https://en.wikipedia.org/wiki/Rishikesh",
+    "credit": "Wikimedia / Rishikesh",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/7/74/Trayambakeshwar_Temple_VK.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-6": {
+    "imageUrl": "/cards/india-6.jpg",
+    "title": "Shimla",
+    "source": "https://en.wikipedia.org/wiki/Shimla",
+    "credit": "Wikimedia / Shimla",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Landscape_of_Shimla_%2C_Himachal_Pradesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-7": {
+    "imageUrl": "/cards/india-7.jpg",
+    "title": "Manali, Himachal Pradesh",
+    "source": "https://en.wikipedia.org/wiki/Manali,_Himachal_Pradesh",
+    "credit": "Wikimedia / Manali, Himachal Pradesh",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/03/Manali_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-8": {
+    "imageUrl": "/cards/india-8.jpg",
+    "title": "Leh",
+    "source": "https://en.wikipedia.org/wiki/Leh",
+    "credit": "Wikimedia / Leh",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Leh_City_seen_from_Shanti_Stupa.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-9": {
+    "imageUrl": "/cards/india-9.jpg",
+    "title": "Srinagar",
+    "source": "https://en.wikipedia.org/wiki/Srinagar",
+    "credit": "Wikimedia / Srinagar",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Red_and_Yellow_Tulips.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-10": {
+    "imageUrl": "/cards/india-10.jpg",
+    "title": "Gulmarg",
+    "source": "https://en.wikipedia.org/wiki/Gulmarg",
+    "credit": "Wikimedia / Gulmarg",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Ancient_Temple%2C_Gulmarg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-11": {
+    "imageUrl": "/cards/india-11.jpg",
+    "title": "Darjeeling",
+    "source": "https://en.wikipedia.org/wiki/Darjeeling",
+    "credit": "Wikimedia / Darjeeling",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/96/DarjeelingTrainFruitshop_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-12": {
+    "imageUrl": "/cards/india-12.jpg",
+    "title": "Gangtok",
+    "source": "https://en.wikipedia.org/wiki/Gangtok",
+    "credit": "Wikimedia / Gangtok",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kangch-Goechala.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-13": {
+    "imageUrl": "/cards/india-13.jpg",
+    "title": "Shillong",
+    "source": "https://en.wikipedia.org/wiki/Shillong",
+    "credit": "Wikimedia / Shillong",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Elephant_Falls_II%2C_Shillong.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-14": {
+    "imageUrl": "/cards/india-14.jpg",
+    "title": "Cherrapunji",
+    "source": "https://en.wikipedia.org/wiki/Cherrapunji",
+    "credit": "Wikimedia / Cherrapunji",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Cherrapunji.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-15": {
+    "imageUrl": "/cards/india-15.jpg",
+    "title": "Hampi",
+    "source": "https://en.wikipedia.org/wiki/Hampi",
+    "credit": "Wikimedia / Hampi",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-16": {
+    "imageUrl": "/cards/india-16.jpg",
+    "title": "Mysore",
+    "source": "https://en.wikipedia.org/wiki/Mysore",
+    "credit": "Wikimedia / Mysore",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/56/Mysuru_Montage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-17": {
+    "imageUrl": "/cards/india-17.jpg",
+    "title": "Munnar",
+    "source": "https://en.wikipedia.org/wiki/Munnar",
+    "credit": "Wikimedia / Munnar",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Munnar_Overview.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-18": {
+    "imageUrl": "/cards/india-18.jpg",
+    "title": "Alappuzha",
+    "source": "https://en.wikipedia.org/wiki/Alappuzha",
+    "credit": "Wikimedia / Alappuzha",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Alappuzha_Boat_Beauty_W.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-19": {
+    "imageUrl": "/cards/india-19.jpg",
+    "title": "Ooty",
+    "source": "https://en.wikipedia.org/wiki/Ooty",
+    "credit": "Wikimedia / Ooty",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/d/db/Ooty_lake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-20": {
+    "imageUrl": "/cards/india-20.jpg",
+    "title": "Kodaikanal",
+    "source": "https://en.wikipedia.org/wiki/Kodaikanal",
+    "credit": "Wikimedia / Kodaikanal",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/d/da/Boating_in_Kodaikanal_Lake_with_Mist.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-22": {
+    "imageUrl": "/cards/india-22.jpg",
+    "title": "Lakshadweep",
+    "source": "https://en.wikipedia.org/wiki/Lakshadweep",
+    "credit": "Wikimedia / Lakshadweep",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/7/72/A_beach_side_resort_at_Kadmat_Island%2C_Lakshadweep.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-23": {
+    "imageUrl": "/cards/india-23.png",
+    "title": "Andaman Islands",
+    "source": "https://en.wikipedia.org/wiki/Andaman_Islands",
+    "credit": "Wikimedia / Andaman Islands",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Andaman_Islands.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-0": {
+    "imageUrl": "/cards/animals-0.jpg",
+    "title": "Tiger",
+    "source": "https://en.wikipedia.org/wiki/Tiger",
+    "credit": "Wikimedia / Tiger",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-1": {
+    "imageUrl": "/cards/animals-1.jpg",
+    "title": "Lion",
+    "source": "https://en.wikipedia.org/wiki/Lion",
+    "credit": "Wikimedia / Lion",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-2": {
+    "imageUrl": "/cards/animals-2.jpg",
+    "title": "Snow leopard",
+    "source": "https://en.wikipedia.org/wiki/Snow_leopard",
+    "credit": "Wikimedia / Snow leopard",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Irbis4.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-3": {
+    "imageUrl": "/cards/animals-3.jpg",
+    "title": "Cheetah",
+    "source": "https://en.wikipedia.org/wiki/Cheetah",
+    "credit": "Wikimedia / Cheetah",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/92/Male_cheetah_facing_left_in_South_Africa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-4": {
+    "imageUrl": "/cards/animals-4.jpg",
+    "title": "Giant panda",
+    "source": "https://en.wikipedia.org/wiki/Giant_panda",
+    "credit": "Wikimedia / Giant panda",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Grosser_Panda.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-5": {
+    "imageUrl": "/cards/animals-5.jpg",
+    "title": "Red panda",
+    "source": "https://en.wikipedia.org/wiki/Red_panda",
+    "credit": "Wikimedia / Red panda",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Red_Panda_%2824986761703%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-6": {
+    "imageUrl": "/cards/animals-6.jpg",
+    "title": "Koala",
+    "source": "https://en.wikipedia.org/wiki/Koala",
+    "credit": "Wikimedia / Koala",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/4/49/Koala_climbing_tree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-7": {
+    "imageUrl": "/cards/animals-7.jpg",
+    "title": "Giraffe",
+    "source": "https://en.wikipedia.org/wiki/Giraffe",
+    "credit": "Wikimedia / Giraffe",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Giraffe_Mikumi_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-8": {
+    "imageUrl": "/cards/animals-8.jpg",
+    "title": "Zebra",
+    "source": "https://en.wikipedia.org/wiki/Zebra",
+    "credit": "Wikimedia / Zebra",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/96/Plains_Zebra_Equus_quagga_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-9": {
+    "imageUrl": "/cards/animals-9.jpg",
+    "title": "African bush elephant",
+    "source": "https://en.wikipedia.org/wiki/African_bush_elephant",
+    "credit": "Wikimedia / African bush elephant",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-10": {
+    "imageUrl": "/cards/animals-10.jpg",
+    "title": "Hippopotamus",
+    "source": "https://en.wikipedia.org/wiki/Hippopotamus",
+    "credit": "Wikimedia / Hippopotamus",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Portrait_Hippopotamus_in_the_water.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-11": {
+    "imageUrl": "/cards/animals-11.jpg",
+    "title": "White rhinoceros",
+    "source": "https://en.wikipedia.org/wiki/White_rhinoceros",
+    "credit": "Wikimedia / White rhinoceros",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/2/28/109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-12": {
+    "imageUrl": "/cards/animals-12.jpg",
+    "title": "Meerkat",
+    "source": "https://en.wikipedia.org/wiki/Meerkat",
+    "credit": "Wikimedia / Meerkat",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Meerkat_%28Suricata_suricatta%29_Tswalu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-13": {
+    "imageUrl": "/cards/animals-13.jpg",
+    "title": "Capybara",
+    "source": "https://en.wikipedia.org/wiki/Capybara",
+    "credit": "Wikimedia / Capybara",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/7/71/Capybaracropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-14": {
+    "imageUrl": "/cards/animals-14.jpg",
+    "title": "Sea otter",
+    "source": "https://en.wikipedia.org/wiki/Sea_otter",
+    "credit": "Wikimedia / Sea otter",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/02/Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-15": {
+    "imageUrl": "/cards/animals-15.jpg",
+    "title": "Bottlenose dolphin",
+    "source": "https://en.wikipedia.org/wiki/Bottlenose_dolphin",
+    "credit": "Wikimedia / Bottlenose dolphin",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/10/Tursiops_truncatus_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-16": {
+    "imageUrl": "/cards/animals-16.jpg",
+    "title": "Orca",
+    "source": "https://en.wikipedia.org/wiki/Orca",
+    "credit": "Wikimedia / Orca",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/37/Killerwhales_jumping.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-17": {
+    "imageUrl": "/cards/animals-17.jpg",
+    "title": "Humpback whale",
+    "source": "https://en.wikipedia.org/wiki/Humpback_whale",
+    "credit": "Wikimedia / Humpback whale",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Humpback_whale_breaching_off_Cabo_San_Lucas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-18": {
+    "imageUrl": "/cards/animals-18.jpg",
+    "title": "Emperor penguin",
+    "source": "https://en.wikipedia.org/wiki/Emperor_penguin",
+    "credit": "Wikimedia / Emperor penguin",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-19": {
+    "imageUrl": "/cards/animals-19.jpg",
+    "title": "Atlantic puffin",
+    "source": "https://en.wikipedia.org/wiki/Atlantic_puffin",
+    "credit": "Wikimedia / Atlantic puffin",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Puffin_%28Fratercula_arctica%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-20": {
+    "imageUrl": "/cards/animals-20.jpg",
+    "title": "Bald eagle",
+    "source": "https://en.wikipedia.org/wiki/Bald_eagle",
+    "credit": "Wikimedia / Bald eagle",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-21": {
+    "imageUrl": "/cards/animals-21.jpg",
+    "title": "Red fox",
+    "source": "https://en.wikipedia.org/wiki/Red_fox",
+    "credit": "Wikimedia / Red fox",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-22": {
+    "imageUrl": "/cards/animals-22.jpg",
+    "title": "Arctic wolf",
+    "source": "https://en.wikipedia.org/wiki/Arctic_wolf",
+    "credit": "Wikimedia / Arctic wolf",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/64/Arctic_Wolf_in_Aulavik_National_Park_04_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "animals-23": {
+    "imageUrl": "/cards/animals-23.jpg",
+    "title": "Golden Retriever",
+    "source": "https://en.wikipedia.org/wiki/Golden_Retriever",
+    "credit": "Wikimedia / Golden Retriever",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Golden_Retriever_Dukedestiny01_drvd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-1": {
+    "imageUrl": "/cards/gaming-1.png",
+    "title": "Grand Theft Auto V",
+    "source": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+    "credit": "Wikimedia / Grand Theft Auto V",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-2": {
+    "imageUrl": "/cards/gaming-2.jpg",
+    "title": "Red Dead Redemption 2",
+    "source": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+    "credit": "Wikimedia / Red Dead Redemption 2",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/4/44/Red_Dead_Redemption_II.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-3": {
+    "imageUrl": "/cards/gaming-3.jpg",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild",
+    "credit": "Wikimedia / The Legend of Zelda: Breath of the Wild",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-4": {
+    "imageUrl": "/cards/gaming-4.jpg",
+    "title": "Super Mario Odyssey",
+    "source": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+    "credit": "Wikimedia / Super Mario Odyssey",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/8/8d/Super_Mario_Odyssey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-5": {
+    "imageUrl": "/cards/gaming-5.jpg",
+    "title": "Mario Kart 8",
+    "source": "https://en.wikipedia.org/wiki/Mario_Kart_8",
+    "credit": "Wikimedia / Mario Kart 8",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/b/b5/MarioKart8Boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-6": {
+    "imageUrl": "/cards/gaming-6.jpg",
+    "title": "Animal Crossing: New Horizons",
+    "source": "https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons",
+    "credit": "Wikimedia / Animal Crossing: New Horizons",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/1/1f/Animal_Crossing_New_Horizons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-7": {
+    "imageUrl": "/cards/gaming-7.png",
+    "title": "Stardew Valley",
+    "source": "https://en.wikipedia.org/wiki/Stardew_Valley",
+    "credit": "Wikimedia / Stardew Valley",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/f/fd/Logo_of_Stardew_Valley.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-8": {
+    "imageUrl": "/cards/gaming-8.jpg",
+    "title": "Terraria",
+    "source": "https://en.wikipedia.org/wiki/Terraria",
+    "credit": "Wikimedia / Terraria",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/1/1a/Terraria_Steam_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-9": {
+    "imageUrl": "/cards/gaming-9.jpg",
+    "title": "Portal 2",
+    "source": "https://en.wikipedia.org/wiki/Portal_2",
+    "credit": "Wikimedia / Portal 2",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/f/f9/Portal2cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-10": {
+    "imageUrl": "/cards/gaming-10.jpg",
+    "title": "Half-Life 2",
+    "source": "https://en.wikipedia.org/wiki/Half-Life_2",
+    "credit": "Wikimedia / Half-Life 2",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/2/25/Half-Life_2_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-11": {
+    "imageUrl": "/cards/gaming-11.png",
+    "title": "The Elder Scrolls V: Skyrim",
+    "source": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V:_Skyrim",
+    "credit": "Wikimedia / The Elder Scrolls V: Skyrim",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/1/15/The_Elder_Scrolls_V_Skyrim_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-12": {
+    "imageUrl": "/cards/gaming-12.jpg",
+    "title": "The Witcher 3: Wild Hunt",
+    "source": "https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt",
+    "credit": "Wikimedia / The Witcher 3: Wild Hunt",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/0/0c/Witcher_3_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-13": {
+    "imageUrl": "/cards/gaming-13.jpg",
+    "title": "Elden Ring",
+    "source": "https://en.wikipedia.org/wiki/Elden_Ring",
+    "credit": "Wikimedia / Elden Ring",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-14": {
+    "imageUrl": "/cards/gaming-14.jpg",
+    "title": "God of War (2018 video game)",
+    "source": "https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)",
+    "credit": "Wikimedia / God of War (2018 video game)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/a/a7/God_of_War_4_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-15": {
+    "imageUrl": "/cards/gaming-15.jpg",
+    "title": "Hades (video game)",
+    "source": "https://en.wikipedia.org/wiki/Hades_(video_game)",
+    "credit": "Wikimedia / Hades (video game)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/c/cc/Hades_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-16": {
+    "imageUrl": "/cards/gaming-16.jpg",
+    "title": "Hollow Knight",
+    "source": "https://en.wikipedia.org/wiki/Hollow_Knight",
+    "credit": "Wikimedia / Hollow Knight",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/d/de/Hollow_Knight_2026_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-17": {
+    "imageUrl": "/cards/gaming-17.png",
+    "title": "Celeste (video game)",
+    "source": "https://en.wikipedia.org/wiki/Celeste_(video_game)",
+    "credit": "Wikimedia / Celeste (video game)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Celeste_box_art_full.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-18": {
+    "imageUrl": "/cards/gaming-18.png",
+    "title": "Cuphead",
+    "source": "https://en.wikipedia.org/wiki/Cuphead",
+    "credit": "Wikimedia / Cuphead",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/e/eb/Cuphead_%28artwork%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-19": {
+    "imageUrl": "/cards/gaming-19.jpg",
+    "title": "Rocket League",
+    "source": "https://en.wikipedia.org/wiki/Rocket_League",
+    "credit": "Wikimedia / Rocket League",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Rocket_League_coverart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-20": {
+    "imageUrl": "/cards/gaming-20.jpg",
+    "title": "Among Us",
+    "source": "https://en.wikipedia.org/wiki/Among_Us",
+    "credit": "Wikimedia / Among Us",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/9/9a/Among_Us_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-23": {
+    "imageUrl": "/cards/gaming-23.jpg",
+    "title": "Counter-Strike 2",
+    "source": "https://en.wikipedia.org/wiki/Counter-Strike_2",
+    "credit": "Wikimedia / Counter-Strike 2",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/f/f2/CS2_Cover_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-0": {
+    "imageUrl": "/cards/cartoons-0.png",
+    "title": "Tom and Jerry",
+    "source": "https://commons.wikimedia.org/wiki/File:Tom_and_Jerry_logo.svg",
+    "credit": "Wikimedia / Tom and Jerry",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Tom_and_Jerry_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "cartoons-6": {
+    "imageUrl": "/cards/cartoons-6.jpg",
+    "title": "The Powerpuff Girls",
+    "source": "https://en.wikipedia.org/wiki/File:Powerpuff_girls_characters.jpg",
+    "credit": "Wikimedia / The Powerpuff Girls",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/9/95/Powerpuff_girls_characters.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "cartoons-14": {
+    "imageUrl": "/cards/cartoons-14.png",
+    "title": "DuckTales (1987 TV series)",
+    "source": "https://en.wikipedia.org/wiki/DuckTales_(1987_TV_series)",
+    "credit": "Wikimedia / DuckTales (1987 TV series)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/69/DuckTales_%281987_TV_series%29_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "cartoons-15": {
+    "imageUrl": "/cards/cartoons-15.png",
+    "title": "Chip 'n Dale: Rescue Rangers (TV series)",
+    "source": "https://en.wikipedia.org/wiki/Chip_%27n_Dale:_Rescue_Rangers_(TV_series)",
+    "credit": "Wikimedia / Chip 'n Dale: Rescue Rangers (TV series)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/e/e5/Chip_%27n%27_Dale_Rescue_Rangers_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "superheroes-5": {
+    "imageUrl": "/cards/superheroes-5.png",
+    "title": "Captain America",
+    "source": "https://en.wikipedia.org/wiki/File:Captain_America.png",
+    "credit": "Wikimedia / Captain America",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/f/f4/Captain_America.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "bollywood-4": {
+    "imageUrl": "/cards/bollywood-4.jpg",
+    "title": "Dangal (2016 film)",
+    "source": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+    "credit": "Wikimedia / Dangal (2016 film)",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/9/99/Dangal_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "india-21": {
+    "imageUrl": "/cards/india-21.jpg",
+    "title": "Pondicherry",
+    "source": "https://en.wikipedia.org/wiki/Pondicherry",
+    "credit": "Wikimedia / Pondicherry",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Pondicherry-Rock_beach_aerial_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "gaming-0": {
+    "imageUrl": "/cards/gaming-0.png",
+    "title": "Minecraft",
+    "source": "https://commons.wikimedia.org/wiki/File:Caves_%26_Cliffs_II_-_Alex_%26_Steve_I.png",
+    "credit": "Wikimedia / Minecraft",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Caves_%26_Cliffs_II_-_Alex_%26_Steve_I.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "gaming-21": {
+    "imageUrl": "/cards/gaming-21.jpg",
+    "title": "Fall Guys",
+    "source": "https://en.wikipedia.org/wiki/File:Fall_Guys_cover.jpg",
+    "credit": "Wikimedia / Fall Guys",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/5/5e/Fall_Guys_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "gaming-22": {
+    "imageUrl": "/cards/gaming-22.jpg",
+    "title": "Fortnite Battle Royale",
+    "source": "https://en.wikipedia.org/wiki/File:Battling_in_fortnite.jpg",
+    "credit": "Wikimedia / Fortnite Battle Royale",
+    "originalImage": "https://upload.wikimedia.org/wikipedia/en/2/28/Battling_in_fortnite.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  }
+}
